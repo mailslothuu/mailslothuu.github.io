@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="mailslothuu Mobile - smartphones, tablets, wearables, audio and mobile accessories.">
+<title>mailslothuu Mobile | Smartphones & Accessories</title>
+<link rel="icon" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="topbar">Free demo shipping on orders over $100 · Professional mobile storefront</div>
+
+<header class="header">
+  <div class="container nav">
+    <button id="menuBtn" class="menu-btn">☰</button>
+    <a href="#home" class="brand"><img src="assets/logo.svg" alt="mailslothuu Mobile"></a>
+    <nav id="navMenu">
+      <a href="#shop">Shop</a>
+      <a href="#categories">Categories</a>
+      <a href="#services">Why Us</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button id="searchBtn" class="plain-btn">⌕</button>
+      <button id="cartBtn" class="cart-button">Cart <span id="cartCount">0</span></button>
+    </div>
+  </div>
+  <div id="searchPanel" class="search-panel">
+    <div class="container search-inner">
+      <input id="searchInput" placeholder="Search phones, audio, chargers...">
+      <button id="closeSearch">Close</button>
+    </div>
+  </div>
+</header>
+
+<main>
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow">SMARTER MOBILE TECH</span>
+      <h1>Devices and accessories that keep up with you.</h1>
+      <p>Shop modern smartphones, tablets, smartwatches, audio, charging gear and everyday mobile accessories in a clean professional storefront.</p>
+      <div class="hero-actions">
+        <a href="#shop" class="btn primary">Shop Products</a>
+        <a href="#categories" class="btn secondary">Browse Categories</a>
+      </div>
+      <div class="hero-benefits">
+        <span>Modern devices</span>
+        <span>Clear pricing</span>
+        <span>Easy shopping</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <img src="assets/hero.svg" alt="Featured smartphone">
+      <div class="hero-card">
+        <span>Featured</span>
+        <strong>Nova X Pro 5G</strong>
+        <em>$699</em>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="category-strip" id="categories">
+  <div class="container">
+    <span>Smartphones</span><span>Tablets</span><span>Wearables</span><span>Audio</span><span>Charging</span><span>Accessories</span>
+  </div>
+</section>
+
+<section class="section shop" id="shop">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">SHOP</span><h2>Featured mobile products.</h2></div>
+      <p>Every product includes a visible image, clear price, quick details and an add-to-cart button.</p>
+    </div>
+
+    <div class="toolbar">
+      <div class="filters">
+        <button class="filter active" data-filter="All">All</button>
+        <button class="filter" data-filter="Smartphones">Smartphones</button>
+        <button class="filter" data-filter="Audio">Audio</button>
+        <button class="filter" data-filter="Charging">Charging</button>
+        <button class="filter" data-filter="Accessories">Accessories</button>
+      </div>
+      <select id="sortSelect">
+        <option value="featured">Featured</option>
+        <option value="low">Price: Low to High</option>
+        <option value="high">Price: High to Low</option>
+        <option value="name">Name: A-Z</option>
+      </select>
+    </div>
+
+    <div id="productGrid" class="product-grid"></div>
+    <div id="emptyState" class="empty-state">No matching products found.</div>
+  </div>
+</section>
+
+<section class="promo">
+  <div class="promo-copy">
+    <span class="eyebrow light">MOBILE ESSENTIALS</span>
+    <h2>Everything around your phone, in one place.</h2>
+    <p>From power and protection to audio and wearables, mailslothuu Mobile is designed to present a complete mobile lifestyle catalog.</p>
+    <a href="#shop" class="btn bright">Explore the Store</a>
+  </div>
+  <div class="promo-art">
+    <div class="phone-shape"></div>
+    <div class="watch-shape"></div>
+    <div class="earbud-shape"></div>
+  </div>
+</section>
+
+<section class="section benefits" id="services">
+  <div class="container">
+    <div class="section-head centered">
+      <div><span class="eyebrow">WHY MAILSLOTHUU MOBILE</span><h2>A cleaner way to shop mobile technology.</h2></div>
+    </div>
+    <div class="benefit-grid">
+      <article><span>01</span><h3>Clear product presentation</h3><p>Modern product cards with visible images, pricing, categories and descriptions.</p></article>
+      <article><span>02</span><h3>Functional shopping cart</h3><p>Add products, update quantities, remove items and review your subtotal instantly.</p></article>
+      <article><span>03</span><h3>Responsive experience</h3><p>The storefront adapts cleanly to desktop, tablet and mobile screens.</p></article>
+      <article><span>04</span><h3>GitHub Pages ready</h3><p>Upload the files directly to your repository and publish the storefront online.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="container contact-grid">
+    <div>
+      <span class="eyebrow light">CUSTOMER SUPPORT</span>
+      <h2>Questions about a device?</h2>
+      <p>Use this area for product availability, accessories, compatibility questions or general customer support.</p>
+    </div>
+    <form onsubmit="event.preventDefault();alert('Demo form — connect your official email or form provider before publishing.');">
+      <input required placeholder="Name">
+      <input type="email" required placeholder="Email">
+      <select><option>Product question</option><option>Compatibility</option><option>Order support</option><option>Business inquiry</option></select>
+      <textarea rows="5" placeholder="How can we help?"></textarea>
+      <button class="btn bright full" type="submit">Send Message</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container footer-grid">
+    <div><img src="assets/logo.svg" class="footer-logo"><p>Smartphones, accessories and modern mobile technology.</p></div>
+    <div><strong>Shop</strong><a href="#shop">All Products</a><a href="#shop">Smartphones</a><a href="#shop">Audio</a></div>
+    <div><strong>Company</strong><a href="#services">Why Us</a><a href="#contact">Contact</a><a href="#home">Back to Top</a></div>
+  </div>
+  <div class="container footer-bottom">© 2026 mailslothuu Mobile · Demo storefront</div>
+</footer>
+
+<div id="overlay" class="overlay"></div>
+
+<aside id="cartDrawer" class="cart-drawer">
+  <div class="drawer-head">
+    <div><span>YOUR CART</span><strong id="drawerCount">0 items</strong></div>
+    <button id="closeCart">×</button>
+  </div>
+  <div id="cartItems" class="cart-items"></div>
+  <div id="cartEmpty" class="cart-empty"><div>▣</div><h3>Your cart is empty</h3><p>Add a product to get started.</p></div>
+  <div id="cartSummary" class="cart-summary">
+    <div><span>Subtotal</span><strong id="subtotal">$0</strong></div>
+    <p>Shipping and taxes calculated at checkout.</p>
+    <button id="checkoutBtn" class="btn primary full">Demo Checkout</button>
+  </div>
+</aside>
+
+<div id="productModal" class="product-modal">
+  <button id="modalClose" class="modal-close">×</button>
+  <div class="modal-grid">
+    <img id="modalImage" alt="">
+    <div>
+      <span id="modalCategory" class="eyebrow"></span>
+      <h2 id="modalName"></h2>
+      <div id="modalPrice" class="modal-price"></div>
+      <p id="modalDesc"></p>
+      <button id="modalAdd" class="btn primary full">Add to Cart</button>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast">Added to cart</div>
+
+<script src="script.js"></script>
+</body>
+</html>

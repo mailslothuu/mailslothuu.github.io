@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 520">
+    <defs>
+      <linearGradient id="bg" x1="0" y1="1"><stop stop-color="#eef4ff"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+      <linearGradient id="screen" x1="0" x2="1"><stop stop-color="#db2777"/><stop offset="1" stop-color="#111827"/></linearGradient>
+      <filter id="shadow"><feDropShadow dx="0" dy="18" stdDeviation="18" flood-opacity=".16"/></filter>
+    </defs>
+    <rect width="700" height="520" rx="32" fill="url(#bg)"/>
+    <circle cx="585" cy="95" r="110" fill="#db2777" opacity=".10"/>
+    <circle cx="110" cy="440" r="120" fill="#db2777" opacity=".08"/>
+    <g filter="url(#shadow)">
+        <rect x="230" y="60" width="240" height="400" rx="50" fill="#db2777" opacity=".18" stroke="#db2777" stroke-width="18"/>
+        <rect x="275" y="95" width="90" height="90" rx="26" fill="#111827"/>
+        <circle cx="305" cy="125" r="17" fill="#db2777"/><circle cx="340" cy="150" r="17" fill="#db2777"/>
+        <circle cx="350" cy="285" r="58" fill="#fff" opacity=".6"/>
+        </g></svg>
